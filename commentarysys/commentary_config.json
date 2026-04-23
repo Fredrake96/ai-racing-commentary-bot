@@ -1,0 +1,21 @@
+{
+    "density": "normal",
+    "style": "balanced",
+    "focus": [],
+    "main_voice": "en-US-GuyNeural",
+    "analyst_voice": "en-GB-SoniaNeural",
+    "idle_interval": 15.0,
+    "enable_log": true,
+    "llm_enabled": true,
+    "llm_endpoint": "http://localhost:11434/api/chat",
+    "llm_model": "commentary-fast",
+    "llm_timeout": 3.0,
+    "window_llm_model": "commentary-window",
+    "window_llm_timeout": 8.0,
+    "llm_sometimes_prob": 0.4,
+    "llm_routing": "information_gain",
+    "narrative_arc_enabled": true,
+    "window_llm_enabled": true,
+    "window_llm_interval": 8.0,
+    "density_control_enabled": true
+}
